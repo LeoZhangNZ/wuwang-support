@@ -1,0 +1,56 @@
+:root {
+  color-scheme: light;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+  color: #142520;
+  background: #f9fbfa;
+  line-height: 1.65;
+  --ink-muted: #455b51;
+  --link: #116342;
+  --rule: #d5e3db;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+
+.shell {
+  width: min(100% - 2.5rem, 46rem);
+  margin-inline: auto;
+}
+
+header.shell {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding-block: 1.2rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+.brand { color: inherit; font-weight: 750; text-decoration: none; }
+nav { display: flex; gap: 1.1rem; flex-wrap: wrap; }
+nav a { font-size: .95rem; text-decoration: none; }
+nav a[aria-current] { font-weight: 700; text-decoration: underline; text-underline-offset: .25em; }
+a { color: var(--link); overflow-wrap: anywhere; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
+
+main { padding-block: clamp(2rem, 7vw, 4.5rem) 4rem; }
+h1 { font-size: clamp(2rem, 6vw, 3.05rem); line-height: 1.17; margin: 0 0 .85rem; }
+h2 { font-size: 1.3rem; line-height: 1.35; margin: 0 0 .7rem; }
+p { margin: .5rem 0; }
+.intro, dd, .contact p { color: var(--ink-muted); }
+.intro { font-size: 1.08rem; }
+
+.contact {
+  margin-top: 2rem;
+  padding: clamp(1rem, 3vw, 1.5rem);
+  background: #ebf5ee;
+  border: 1px solid #cde2d2;
+  border-radius: .85rem;
+}
+
+.contact a { font-weight: 650; }
+.guide, .policy section { margin-top: 2rem; }
+dl { margin: .75rem 0 0; }
+dt { padding-top: .9rem; border-top: 1px solid var(--rule); font-weight: 700; }
+dd { margin: .32rem 0 .9rem; }
